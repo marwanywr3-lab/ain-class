@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Board } from "./Board";
 import { Editor } from "./Editor";
 import { Home } from "./Home";
+import { ThemePicker } from "./ThemePicker";
 import logo from "./logo-light.svg";
 
 export function App() {
@@ -22,7 +23,10 @@ export function App() {
         <a href="#/">
           <img src={logo} alt="عين class" />
         </a>
-        <a className="top-link" href="https://ain-seen.marwanbarbood.com">لعبة عين سين</a>
+        <div className="top-tools">
+          <ThemePicker />
+          <a className="top-link" href="https://ain-seen.marwanbarbood.com">لعبة عين سين</a>
+        </div>
       </header>
       {page === "new" ? (
         <Editor key="new" />

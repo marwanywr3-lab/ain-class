@@ -24,7 +24,7 @@ export interface Play {
 export const MIN_PARAGRAPHS = 2;
 export const MAX_PARAGRAPHS = 6;
 export const TIMERS = [0, 20, 30, 45, 60, 90] as const;
-export const DEFAULT_TEAMS: [string, string] = ["الفريق الأزرق", "الفريق البرتقالي"];
+export const DEFAULT_TEAMS: [string, string] = ["الفريق الأول", "الفريق الثاني"];
 
 const LESSONS = "ain-class-lessons-v1";
 const PLAY = "ain-class-play-v1:";

@@ -1,7 +1,6 @@
 import { useState, type ChangeEvent } from "react";
 import { deleteLesson, exportLesson, hasCell, loadLessons, newId, parseLesson, POINTS, saveLesson } from "./lesson";
 import classLogo from "./logo-light.svg";
-import classLogoWhite from "./logo-dark.svg";
 import seenLogo from "./ainseen-white.svg";
 
 export function Home() {
@@ -26,29 +25,28 @@ export function Home() {
   };
 
   return (
-    <main className="home">
+    <main>
       <section className="hero">
-        <img className="hero-logo" src={classLogo} alt="عين class" />
-        <p>حوّل درسك إلى مسابقة بين فريقين على السبورة الذكية في ١٠ إلى ١٥ دقيقة.</p>
-        <div className="hero-actions">
-          <a className="button primary" href="#/new">إنشاء class</a>
-          <label className="button">
-            استيراد درس
-            <input className="visually-hidden" type="file" accept=".json,application/json" onChange={importFile} />
-          </label>
-        </div>
-        <div className="hero-ecosystem">
-          <a className="eco-card eco-seen" href="https://ain-seen.marwanbarbood.com">
-            <img src={seenLogo} alt="عين سين" />
-            <span>لعبة الأسئلة العامة</span>
-          </a>
-          <a className="eco-card eco-class" href="https://ain-class.marwanbarbood.com">
-            <img src={classLogoWhite} alt="عين class" />
-            <span>مسابقات الدروس للمعلمين</span>
-          </a>
+        <div className="hero-content">
+          <img className="hero-logo" src={classLogo} alt="عين class" />
+          <p>حوّل درسك إلى مسابقة بين فريقين على السبورة الذكية في ١٠ إلى ١٥ دقيقة.</p>
+          <div className="hero-actions">
+            <a className="button primary" href="#/new">إنشاء class</a>
+            <label className="button">
+              استيراد درس
+              <input className="visually-hidden" type="file" accept=".json,application/json" onChange={importFile} />
+            </label>
+          </div>
+          <div className="hero-ecosystem">
+            <a className="eco-card" href="https://ain-seen.marwanbarbood.com">
+              <img src={seenLogo} alt="عين سين" />
+              <span>لعبة الأسئلة العامة</span>
+            </a>
+          </div>
         </div>
       </section>
 
+      <div className="home">
       {message && <p className="notice" role="status">{message}</p>}
 
       <section className="lessons">
@@ -88,6 +86,7 @@ export function Home() {
           </ul>
         )}
       </section>
+      </div>
     </main>
   );
 }
