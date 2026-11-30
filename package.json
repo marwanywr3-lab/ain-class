@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "check": "tsc && tsc -p server/tsconfig.json",
+    "test": "node --test server/api.test.ts",
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
@@ -14,9 +16,11 @@
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261109.1",
     "@types/react": "^18.3.31",
     "@types/react-dom": "^18.3.7",
     "typescript": "^7.0.2",
-    "vite": "^6.4.5"
+    "vite": "^6.4.5",
+    "wrangler": "^4.158.0"
   }
 }
