@@ -46,7 +46,7 @@ const lesson = {
 };
 const register = async (email: string) => {
   const password = crypto.randomUUID();
-  const result = await call("POST", "/auth/register", { name: "Teacher " + email, email, password });
+  const result = await call("POST", "/auth/register", { name: "Teacher " + email.split("@")[0], email, password });
   assert.equal(result.status, 200);
   return { email, password, token: result.data.token as string };
 };
