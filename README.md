@@ -21,7 +21,6 @@
 | النوع | الاسم | القيمة |
 |---|---|---|
 | Secret | `CLOUDFLARE_API_TOKEN` | رمز بصلاحية Workers Scripts و D1 |
-| Variable | `CLOUDFLARE_ACCOUNT_ID` | معرّف حساب Cloudflare |
 | Secret | `ADMIN_KEY` | مفتاح المشرف، ١٢ حرفًا عشوائيًا على الأقل |
 
 ثم شغّل workflow من تبويب Actions. بدون الرمز يُنشر الموقع بلا مزايا سحابية.
