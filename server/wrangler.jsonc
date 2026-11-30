@@ -1,0 +1,20 @@
+{
+  "name": "ain-class-api",
+  "main": "index.ts",
+  "compatibility_date": "2025-09-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ain-class",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "."
+    }
+  ],
+  "ratelimits": [
+    { "name": "AUTH_LIMITER", "namespace_id": "2001", "simple": { "limit": 20, "period": 60 } },
+    { "name": "CODE_LIMITER", "namespace_id": "2002", "simple": { "limit": 30, "period": 60 } }
+  ],
+  "vars": {
+    "ALLOWED_ORIGINS": "https://ain-class.marwanbarbood.com"
+  }
+}
