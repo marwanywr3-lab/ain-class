@@ -1,6 +1,6 @@
-# عين class
+# بلبل class
 
-مسابقات تفاعلية بين فريقين من فقرات الدرس، للسبورة الذكية. امتداد تعليمي للعبة [عين سين](https://ain-seen.marwanbarbood.com).
+مسابقات تفاعلية بين فريقين من فقرات الدرس، للسبورة الذكية. امتداد تعليمي للعبة [بلبل](https://bulbul.marwanbarbood.com).
 
 الموقع: https://ain-class.marwanbarbood.com
 
