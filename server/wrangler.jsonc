@@ -16,6 +16,6 @@
     { "name": "CODE_LIMITER", "namespace_id": "2002", "simple": { "limit": 30, "period": 60 } }
   ],
   "vars": {
-    "ALLOWED_ORIGINS": "https://ain-class.marwanbarbood.com"
+    "ALLOWED_ORIGINS": "https://bulbul-class.marwanbarbood.com,https://ain-class.marwanbarbood.com"
   }
 }
