@@ -11,8 +11,8 @@ import {
   saveLesson,
   type Lesson,
 } from "./lesson";
-import classLogo from "./logo-light.svg";
-import seenLogo from "./ainseen-white.svg";
+import { BrandMark } from "./BrandMark";
+import bulbulHead from "./bulbul-head.png";
 
 const LIBRARY_STATE = { pending: "بانتظار مراجعة المشرف", approved: "منشور في المكتبة", rejected: "رفضه المشرف" };
 
@@ -84,8 +84,8 @@ export function Home() {
     <main>
       <section className="hero">
         <div className="hero-content">
-          <img className="hero-logo" src={classLogo} alt="عين class" />
-          <p>حوّل درسك إلى مسابقة بين فريقين على السبورة الذكية في ١٠ إلى ١٥ دقيقة.</p>
+          <BrandMark className="hero-logo" />
+          <p>حوّل درسك إلى مسابقة ممتعة بين فريقين على السبورة الذكية في ١٠ إلى ١٥ دقيقة.</p>
           <div className="hero-actions">
             <a className="button primary" href="#/new">إنشاء class</a>
             <label className="button">
@@ -108,8 +108,11 @@ export function Home() {
             </form>
           )}
           <div className="hero-ecosystem">
-            <a className="eco-card" href="https://ain-seen.marwanbarbood.com">
-              <img src={seenLogo} alt="عين سين" />
+            <a className="eco-card" href="https://bulbul.marwanbarbood.com">
+              <span className="eco-brand" role="img" aria-label="بلبل">
+                <img src={bulbulHead} alt="" />
+                <strong>بلبل</strong>
+              </span>
               <span>لعبة الأسئلة العامة</span>
             </a>
           </div>

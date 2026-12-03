@@ -4,6 +4,7 @@ export interface Theme {
 }
 
 export const PRESETS: (Theme & { name: string })[] = [
+  { name: "كحلي وأزرق سماوي", primary: "#0b2545", accent: "#2f80ed" },
   { name: "أزرق وبرتقالي", primary: "#00356b", accent: "#fb5100" },
   { name: "بنفسجي ووردي", primary: "#6b2c91", accent: "#d6336c" },
   { name: "فيروزي ووردي", primary: "#0b6e75", accent: "#c93d72" },

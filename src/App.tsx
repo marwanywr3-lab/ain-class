@@ -8,7 +8,7 @@ import { Editor } from "./Editor";
 import { Home } from "./Home";
 import { Library } from "./Library";
 import { ThemePicker } from "./ThemePicker";
-import logo from "./logo-light.svg";
+import { BrandMark } from "./BrandMark";
 
 export function App() {
   const session = useSession();
@@ -27,7 +27,7 @@ export function App() {
     <>
       <header className="top">
         <a href="#/">
-          <img src={logo} alt="عين class" />
+          <BrandMark />
         </a>
         <div className="top-tools">
           {API && (
@@ -37,7 +37,7 @@ export function App() {
             </>
           )}
           <ThemePicker />
-          <a className="top-link" href="https://ain-seen.marwanbarbood.com">لعبة عين سين</a>
+          <a className="top-link" href="https://bulbul.marwanbarbood.com">لعبة بلبل</a>
         </div>
       </header>
       {page === "new" ? (
