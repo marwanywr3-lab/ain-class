@@ -2,7 +2,7 @@
 
 مسابقات تفاعلية بين فريقين من فقرات الدرس، للسبورة الذكية. امتداد تعليمي للعبة [بلبل](https://bulbul.marwanbarbood.com).
 
-الموقع: https://ain-class.marwanbarbood.com
+الموقع: https://bulbul-class.marwanbarbood.com
 
 ## المزايا
 
