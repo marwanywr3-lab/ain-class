@@ -15,7 +15,8 @@ button:disabled { opacity: .45; cursor: default; }
 
 .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px max(16px, 4vw); border-bottom: 1px solid var(--line); }
 .top img { display: block; height: 44px; }
-.top-link { color: var(--accent); font-weight: 800; text-decoration: none; }
+.top-link { display: inline-flex; align-items: center; gap: 6px; color: var(--accent); font-weight: 800; text-decoration: none; }
+.top .top-link img { height: 24px; width: auto; }
 .brand-mark { display: inline-flex; align-items: center; gap: 10px; direction: rtl; color: var(--primary); text-decoration: none; }
 .brand-mark img { display: block; width: auto; height: 44px; }
 .brand-mark strong { direction: ltr; unicode-bidi: isolate; font-size: 30px; font-weight: 900; line-height: 1; }

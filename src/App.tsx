@@ -9,6 +9,7 @@ import { Home } from "./Home";
 import { Library } from "./Library";
 import { ThemePicker } from "./ThemePicker";
 import { BrandMark } from "./BrandMark";
+import bulbulHead from "./bulbul-head.png";
 
 export function App() {
   const session = useSession();
@@ -37,7 +38,7 @@ export function App() {
             </>
           )}
           <ThemePicker />
-          <a className="top-link" href="https://bulbul.marwanbarbood.com">لعبة بلبل</a>
+          <a className="top-link" href="https://bulbul.marwanbarbood.com"><img src={bulbulHead} alt="" />لعبة بلبل</a>
         </div>
       </header>
       {page === "new" ? (
